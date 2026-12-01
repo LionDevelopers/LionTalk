@@ -1,77 +1,295 @@
 [
   {
+    "department": "Statistics",
+    "series": "Mathematical Finance Seminar Series",
+    "entries": [
+      {
+        "seminar_title": "Traveling Waves in Equity Markets with Rank-Based Entry and Exit",
+        "date": "10-Sep-26",
+        "location": "Room 903, 1255 Amsterdam Ave.",
+        "time": "4:10 pm - 5:25 pm",
+        "speaker": "Graeme Baker",
+        "affiliation": "Columbia University",
+        "abstract": "We model equity markets using geometric Brownian particles entering and exiting at rank-dependent intensities. In the many-firm limit, the capital distribution converges uniformly to the solution of a reaction-diffusion equation with reaction term built from the intensities. Calibrated on CRSP data, the reaction term is bistable, and the long-run capital distribution is a traveling wave: we prove existence, uniqueness, and, for constant coefficients, exponential relaxation. Turnover, not drift, stabilizes the calibrated market. With volatility measured rank by rank, the wave tracks the empirical capital distribution in every decade, determines the capitalization growth of diversity-weighted portfolios, and places the market of the past 50 years just inside the boundary of the diverse phase. Turnover reclaims most of what rebalancing gains. Joint work with Caroline Smyth (Columbia College Class of 2026). Preprint: https://arxiv.org/abs/2608.27156",
+        "bio": "N/A"
+      },
+      {
+        "seminar_title": "Passive impact and internalisation in market making",
+        "date": "17-Sep-26",
+        "location": "Room 903, 1255 Amsterdam Ave.",
+        "time": "4:10 pm - 5:25 pm",
+        "speaker": "Robert Boyce",
+        "affiliation": "Imperial",
+        "abstract": "Modern algorithmic market making faces an inherent trade-off between risk management and various forms of market impact. We first derive a model of passive market impact from microscopic principles that can be solved in closed form. Moreover, dealers in the FX market increasingly offer access to internal liquidity pools, which, in addition to providing clients with an alternative means of execution, can create further opportunities for risk management. We proceed to model and investigate these opportunities and observe that passive impact arises endogenously in such a model. These models are calibrated with FX and equities market data.",
+        "bio": "N/A"
+      },
+      {
+        "seminar_title": "Schr\u00f6dinger bridge with transport relaxation",
+        "date": "24-Sep-26",
+        "location": "Room 903, 1255 Amsterdam Ave.",
+        "time": "4:10 pm - 5:25 pm",
+        "speaker": "Luhao Zhang",
+        "affiliation": "Johns Hopkins",
+        "abstract": "Motivated by modern machine learning applications where we only have access to empirical measures constructed from finite samples, we relax the marginal constraints of the classical Schr\u00f6dinger bridge problem by penalizing the transport cost between the bridge's marginals and the prescribed marginals. We derive a duality formula for this transport-relaxed bridge and demonstrate that it reduces to a finite-dimensional concave optimization problem when the prescribed marginals are discrete and the reference distribution is absolutely continuous. We establish the existence and uniqueness of solutions for both the primal and dual problems. Moreover, as the penalty blows up, we characterize the limiting bridge as the solution to a discrete Schr\u00f6dinger bridge problem and identify a leading-order logarithmic divergence. Finally, we propose gradient ascent and Sinkhorn-type algorithms to numerically solve the transport-relaxed Schr\u00f6dinger bridge, establishing a linear convergence rate for both algorithms.",
+        "bio": "N/A"
+      },
+      {
+        "seminar_title": "Position building in competition: from optimal execution to Bayesian games",
+        "date": "01-Oct-26",
+        "location": "Room 903, 1255 Amsterdam Ave.",
+        "time": "4:10 pm - 5:25 pm",
+        "speaker": "Neil Chriss",
+        "affiliation": "Fixed Point Advisors",
+        "abstract": "When a hedge fund or asset manager executes trades, it does not transact into a passive market: other firms with overlapping mandates trade at the same time, and the cost of trading depends on the aggregate of all participants. Classical optimal-execution theory assumes a single trader trading into a market with no competing forces at work; in real markets this assumption is wrong. We develop a unified game-theoretic theory of position building in competition: explicit equilibrium strategies for any number of traders, a method for incorporating real-world constraints, and an extension to situations where firms hold private beliefs about the other firms' trading plans. The result is a quantitative basis for how investors should trade against competitors and a common framework for strategic interaction in financial markets.",
+        "bio": "N/A"
+      },
+      {
+        "seminar_title": "Diffusion approximation to Schr\"odinger bridges and the convergence of entropic potentials",
+        "date": "15-Oct-26",
+        "location": "Room 903, 1255 Amsterdam Ave.",
+        "time": "4:10 pm - 5:25 pm",
+        "speaker": "Soumik Pal",
+        "affiliation": "University of Washington",
+        "abstract": "Consider the Monge-Kantorovich optimal transport problem between two Euclidean densities \u03bc and \u03bd with quadratic cost. The \u03b5-Schr\"odinger bridge is the solution to the entropic regularized problem with regularization parameter \u03b5. As such, this is a solution of an optimization problem on the space of all joint densities with prescribed marginals \u03bc and \u03bd. Schr\"odinger bridges are computationally tractable but rarely explicit, instead given as a solution of a pair of fixed point equations. However, they are frequently used, for small values of \u03b5, as an approximation to the optimal solution of the Monge-Kantorovich problem. To understand the errors of this approximation, it helps to ask if there are good explicit probabilistic approximations that hold as \u03b5 goes to zero. We discuss such approximations in terms of a family of diffusions, called the Mirror Langevin diffusions. This gives the following striking consequence. The \u03b5-entropic Brenier map is defined as the conditional expectation of the second coordinate given the first under the \u03b5-Schr\"odinger bridge. It follows from our aproximation that, under appropriate assumptions, the difference between the \u03b5-entropic Brenier map and the Brenier map is equal to \u03b5 times one-half of the gradient of log\u03bc plus an error that is o(\u03b5) in L2(\u03bc). This expansion holds irrespective of the second marginal \u03bd and the joint coupling.",
+        "bio": "N/A"
+      },
+      {
+        "seminar_title": "Decentralized Bandit Learning in Markov Games",
+        "date": "22-Oct-26",
+        "location": "Room 903, 1255 Amsterdam Ave.",
+        "time": "4:10 pm - 5:25 pm",
+        "speaker": "Mete Soner",
+        "affiliation": "Princeton",
+        "abstract": "In this talk, I will consider a discounted infinite-horizon, general-sum Markov game with continuous actions in discrete time. Agents observe the public state and only their own realized rewards. They know neither their reward functions nor the transition probabilities, do not observe other agents\u2019 actions, and need not even know that other agents are present. I will then outline an algorithm in which agents estimate their value functions as in reinforcement learning and update their controls by gradient descent, estimating the required pseudo-gradient through simultaneous perturbation stochastic approximation based on their private observations. Under strong monotonicity of the negative running-reward gradients and sufficiently small time steps, the algorithm converges almost surely to the unique stationary Markov perfect equilibrium. I will also outline the stochastic approximation proof, discuss the finite-horizon version, and present a convergence rate. This is joint work with Felix H\u00f6fer of the University of Chicago.",
+        "bio": "N/A"
+      },
+      {
+        "seminar_title": "Incomplete Market Equilibrium under Social Comparisons",
+        "date": "29-Oct-26",
+        "location": "Room 903, 1255 Amsterdam Ave.",
+        "time": "4:10 pm - 5:25 pm",
+        "speaker": "Marko Weber",
+        "affiliation": "NUS",
+        "abstract": "We study how social comparisons shape asset prices in an incomplete\u2010market economy with uninsurable income risk. Agents are heterogeneous in preferences, endowments, and in the weights they place on the consumption of others. Using a mean-field game framework with a directed network described by a finite-rank kernel, we derive in closed form the equilibrium interest rate, stock price, and individual consumption and portfolio policies. A social multiplier matrix captures how network interactions reallocate risk across agents. When the comparison network is not too strongly self-reinforcing, social comparisons reduce the market price of hedgeable risk by raising the effective risk tolerance of the economy, as consumption and social reference benchmarks co-move with common shocks. The network structure governing social comparisons determines whether the precautionary\u2010savings motive induced by unhedgeable risk is amplified or mitigated. If all agents exert the same influence on others and are equally sensitive to the rest of the system, as in a doubly stochastic comparison network, the specific network topology does not affect equilibrium prices.",
+        "bio": "N/A"
+      }
+    ]
+  },
+  {
+    "department": "Cancer Dynamics",
+    "series": "IICD Seminar Series",
+    "entries": [
+      {
+        "seminar_title": "IICD Monthly Research Meeting",
+        "date": "02-Dec-26",
+        "location": "Location not specified",
+        "time": "1:00 PM",
+        "speaker": "See Abstract",
+        "affiliation": "N/A",
+        "abstract": "N/A",
+        "bio": "Not detected in text"
+      },
+      {
+        "seminar_title": "IICD Seminar Series: Roel Verhaak, Yale School of Medicine",
+        "date": "09-Dec-26",
+        "location": "Location not specified",
+        "time": "2:00 PM",
+        "speaker": "See Abstract",
+        "affiliation": "N/A",
+        "abstract": "N/A",
+        "bio": "Not detected in text"
+      }
+    ]
+  },
+  {
     "department": "Economics and Politics",
     "series": "Econ and PoliSci Seminar Series",
     "entries": [
       {
-        "seminar_title": "When the Platform Sells the Quality it Ranks: Evidence from Amazon\u2019s Buy Box",
-        "date": "30-Nov-26",
+        "seminar_title": "To be announced.",
+        "date": "01-Dec-26",
         "location": "1101 IAB",
-        "time": "11:30a-12:10p",
-        "speaker": "Riccardo Martina",
-        "affiliation": "Columbia University",
-        "abstract": "When the Platform Sells the Quality it Ranks: Evidence from Amazon\u2019s Buy Box",
-        "bio": "Riccardo Martina is a PhD Student in Economics at Columbia University."
+        "time": "12:00p-1:00p",
+        "speaker": "Shawn Park",
+        "affiliation": "Columbia: Business",
+        "abstract": "To be announced.",
+        "bio": "PhD Student in Finance"
       },
       {
-        "seminar_title": "Learning, Hospital Choice, and Congestion in Emergency Medical Services",
-        "date": "30-Nov-26",
+        "seminar_title": "Working for the Revolving Door",
+        "date": "01-Dec-26",
+        "location": "Room 707",
+        "time": "12:15p-1:30p",
+        "speaker": "Gleason Judd",
+        "affiliation": "Princeton University",
+        "abstract": "Government connections are crucial for revolving-door lobbyists, but their value depends on former colleagues remaining in government. We develop a model analyzing how this interdependence shapes revolving-door careers, revenues, and the effects of regulations. We characterize which workers enter government and when they revolve, showing that most revolvers exit fairly quickly while a smaller group exit after much longer government tenures. These senior revolvers become superstars who earn the highest revenues due to their highly valuable connections, but their premium fades as they lose connections. These connection dynamics amplify revenue inequality among lobbyists. Additionally, revolving-door regulations generate indirect effects by altering the flow of connections, which can reinforce or counteract their intended direct effects. Comparing policies, we find that cooling-off periods are particularly effective, both curtailing lobbying output and selecting for more motivated workers who serve longer tenures. Raising government wages can backfire, by raising the value of revolving-door connections while worsening government selection and turnover.",
+        "bio": "Assistant Professor of Politics"
+      },
+      {
+        "seminar_title": "To be announced.",
+        "date": "01-Dec-26",
+        "location": "IAB 1120",
+        "time": "2:45p-3:45p",
+        "speaker": "Bruno Pellegrino",
+        "affiliation": "Columbia: Business",
+        "abstract": "To be announced.",
+        "bio": "Assistant Professor of Finance"
+      },
+      {
+        "seminar_title": "Intermediaries, Quality Incentives, and Upgrading along Supply Chains",
+        "date": "01-Dec-26",
         "location": "1101 IAB",
-        "time": "12:10p-12:50p",
-        "speaker": "Jack Cenatempo",
-        "affiliation": "Columbia University",
-        "abstract": "Learning, Hospital Choice, and Congestion in Emergency Medical Services",
-        "bio": "Jack Cenatempo is a PhD Student in Economics at Columbia University."
+        "time": "2:45p-4:00p",
+        "speaker": "Lauren Falcao Bergquist",
+        "affiliation": "Yale University",
+        "abstract": "Many low-income countries remain concentrated in low-quality production despite substantial quality premiums in world markets. We study how domestic intermediaries connecting producers to these markets shape incentives for quality upgrading and where it occurs along supply chains. In Uganda\u2019s coffee industry, we collect transaction-level prices and lab-based quality measures along the chain. We document that the quality premium falls by roughly half from the export gate to the farm gate. We develop a model in which intermediaries\u2019 buyer power and their own upgrading can both compress the premium. Buyer power distorts upgrading incentives and shifts profits away from farmers, while intermediary upgrading adds value and can benefit farmers by raising demand for low-quality coffee. To disentangle these mechanisms, we run a field experiment offering randomized, quality-contingent production contracts to farmers and intermediaries to separately identify costs and markdowns. We find that buyer power plays the larger role in compressing the quality premium and reducing farmer welfare, while intermediary upgrading benefits farmers and matters most for aggregate high-quality output. Because these effects pull in opposite directions, counterfactuals show that \u201ccutting out the middleman,\u201d often proposed to curb intermediary market power, involves a trade-off: it raises farmer profits but sharply reduces high-quality exports. By contrast, easing intermediaries\u2019 entry into high-quality trade strengthens competition and expands their upgrading, raising both farmer profits and high-quality exports.",
+        "bio": "Assistant Professor of Economics and Global Affairs"
       },
       {
-        "seminar_title": "Foundations of Robust Optimization: Divergence Preferences",
-        "date": "30-Nov-26",
-        "location": "IAB 1102",
-        "time": "1:00p-2:15p",
-        "speaker": "Tommaso Denti",
-        "affiliation": "NYU: Stern Business",
-        "abstract": "We study a decision maker who, like a subjective expected utility maximizer, uses a reference probability model to assess the likelihood of different states of the world, but worries that the model may be misspecified. They evaluate each choice by minimizing expected utility over alternative models, with a penalty for departures from the reference model. We characterize the preferences that arise when these departures are measured by a statistical divergence. Under these preferences, choices are ranked solely by the distributions of outcomes they induce under the reference model. When two outcome distributions are equally attractive, the decision maker weakly prefers either one to any mixture of the two. We interpret this property as aversion to model misspecification. In two economic examples, we connect this aversion to the informativeness principle in moral hazard problems and show how it can give rise to a winner\u2019s curse in first-price auctions.",
-        "bio": "Tommaso Denti is an Assistant Professor of Economics at NYU Stern Business School."
+        "seminar_title": "To be announced.",
+        "date": "01-Dec-26",
+        "location": "1101 IAB",
+        "time": "4:15p-5:30p",
+        "speaker": "Nicholas Bloom",
+        "affiliation": "Stanford University",
+        "abstract": "To be announced.",
+        "bio": "William D. Eberle Professor of Economics"
+      }
+    ]
+  },
+  {
+    "department": "Statistics",
+    "series": "Applied Probability Seminar Series",
+    "entries": [
+      {
+        "seminar_title": "Tracy-Widom, Gaussian, and Bootstrap: Approximations for Leading Eigenvalues in High-Dimensional PCA",
+        "date": "03-Dec-26",
+        "location": "303 Mudd",
+        "time": "01:10 PM - 02:10 PM",
+        "speaker": "Nina Therese D\u00f6rnemann",
+        "affiliation": "UC Davis",
+        "abstract": "Under certain conditions, the largest eigenvalue of a sample covariance matrix undergoes a well-known phase transition when the sample size n and data dimension p diverge proportionally. In the subcritical regime, this eigenvalue has fluctuations of order n^{-2/3} that can be approximated by a Tracy-Widom distribution, while in the supercritical regime, it has fluctuations of order n^{-1/2} that can be approximated with a Gaussian distribution. However, the statistical problem of determining which regime underlies a given dataset is far from resolved. We develop a new testing framework and procedure to address this problem. In particular, we demonstrate that the procedure has an asymptotically controlled level, and that it is power consistent for certain alternatives. Also, this testing procedure enables the design of a new bootstrap method for approximating the distributions of functionals of the leading sample eigenvalues within the subcritical regime, which is the first such method that is supported by theoretical guarantees.",
+        "bio": "Joint work with Miles E. Lopes from UC Davis, preprint available at https://arxiv.org/pdf/2503.23097"
       },
       {
-        "seminar_title": "Skin Tone and Racial Inequality in the US: Evidence from the 20th Century",
-        "date": "30-Nov-26",
-        "location": "405A IAB",
-        "time": "1:00p-2:00p",
-        "speaker": "Kamelia Stavreva",
-        "affiliation": "Columbia University",
-        "abstract": "Empirical work on racial inequality typically relies on a binary Black\u2013white comparison, treating racial categories as uniform and masking meaningful variation in how individuals are treated within groups. Using newly collected WWII draft registration records containing information on skin tone for the near universe of men born between 1898\u20131929, linked to the 1940 Census, we document large intra-racial disparities by skin color. Black men with light skin earn about 37% more than their darker-skinned peers. This unconditional gap is economically significant\u2014if all Black men earned what light-skinned Black men did, the Black\u2013white earnings gap in 1940 would be roughly 18% smaller. We explore several mechanisms behind these disparities. Comparing brothers raised in the same household, family fixed effects eliminate essentially the entire education gap, yet darker-skinned brothers still earn about 10% less (9 log points), roughly a quarter of the unconditional gap in the sibling sample, pointing to a labor market penalty distinct from the categorical disadvantages tied to racial classification. We then consider the role of discriminatory institutions. While Jim Crow exposure depresses educational attainment for Black men overall, we find no differential impact by skin tone, consistent with the one-drop rule\u2019s uniform legal treatment. Finally, we follow men from 1940 to 1950 and find that among men in the same 1940 occupation, lighter-skinned men were more likely to move into skilled work. Exploiting WWII-driven variation in labor market tightness, we find that shocks that reduced Black\u2013white inequality had no detectable differential effect by skin tone. Our results show that differences in outcomes by skin tone represent a distinct form of inequality, one that reflects both inherited disadvantage and discriminatory forces that sort Black men by color and appear to differ from those driving broader Black-white inequality.",
-        "bio": "Kamelia Stavreva is a PhD Student in Economics at Columbia University."
+        "seminar_title": "TBA",
+        "date": "10-Dec-26",
+        "location": "303 Mudd",
+        "time": "01:10 PM - 02:10 PM",
+        "speaker": "TBA",
+        "affiliation": "TBA",
+        "abstract": "TBA",
+        "bio": "N/A"
       },
       {
-        "seminar_title": "Coordination through Creative Destruction",
-        "date": "30-Nov-26",
-        "location": "N/A",
-        "time": "1:00p-1:45p",
-        "speaker": "Szymon Kopyta",
-        "affiliation": "Columbia University",
-        "abstract": "Coordination through Creative Destruction",
-        "bio": "Szymon Kopyta is a PhD Student in Economics at Columbia University."
+        "seminar_title": "TBA",
+        "date": "17-Dec-26",
+        "location": "303 Mudd",
+        "time": "01:10 PM - 02:10 PM",
+        "speaker": "TBA",
+        "affiliation": "TBA",
+        "abstract": "TBA",
+        "bio": "N/A"
       },
       {
-        "seminar_title": "Customer Capital and the Dynamics of Foreign Tariff Pass-through",
-        "date": "30-Nov-26",
-        "location": "N/A",
-        "time": "1:45p-2:30p",
-        "speaker": "Sahil Lalwani",
-        "affiliation": "Columbia University",
-        "abstract": "Customer Capital and the Dynamics of Foreign Tariff Pass-through",
-        "bio": "Sahil Lalwani is a PhD Student in Economics at Columbia University."
+        "seminar_title": "Holiday",
+        "date": "26-Nov-26",
+        "location": "303 Mudd",
+        "time": "01:10 PM - 02:10 PM",
+        "speaker": "Holiday",
+        "affiliation": "TBA",
+        "abstract": "Holiday",
+        "bio": "N/A"
       },
       {
-        "seminar_title": "Integrity and Unraveling in Carbon Offset Markets",
-        "date": "30-Nov-26",
-        "location": "801 IAB",
-        "time": "3:10p-4:40p",
-        "speaker": "Anna Russo",
-        "affiliation": "Harvard University",
-        "abstract": "Carbon offset markets aim to lower abatement costs through trade, but when adverse selection drives a wedge between credits and true carbon reductions, enforcing unbiased trade\u2014counting credits only for expected reductions\u2014may unravel the market. We investigate this tension in tropical forest offsets. Credits exceed reductions by an order of magnitude. A natural experiment provides direct evidence of unraveling: when a standardized contract pooled heterogeneous credits at a single price, prices fell, adverse selection worsened, and trade collapsed. Yet, buyers value nominal credits beyond their underlying carbon reductions. An equilibrium model of land use, crediting, and demand shows that this demand acts as an implicit subsidy, sustaining trade that adverse selection would otherwise unravel, but with small, vastly overstated abatement. Under unbiased trade, the market unravels even at high carbon prices, despite socially valuable abatement opportunities. Preserving both trade and environmental integrity would require a profound change in market design, substantial subsidies, and major improvements in baseline measurement. Without this, gains from offset trade may not be realizable.",
-        "bio": "Anna Russo is an Assistant Professor of Economics and Social Studies at Harvard University."
+        "seminar_title": "TBA",
+        "date": "19-Nov-26",
+        "location": "303 Mudd",
+        "time": "01:10 PM - 02:10 PM",
+        "speaker": "TBA",
+        "affiliation": "TBA",
+        "abstract": "TBA",
+        "bio": "N/A"
+      },
+      {
+        "seminar_title": "Optimal Stopping Problems in Models with Progressively and Initially Enlarged Filtrations",
+        "date": "11-Nov-26",
+        "location": "303 Mudd",
+        "time": "01:10 PM - 02:10 PM",
+        "speaker": "Pavel Gapeev",
+        "affiliation": "TBA",
+        "abstract": "We derive closed-form solutions to optimal stopping problems related to the pricing of perpetual American standard and lookback put and call options in extensions of the Black-Merton-Scholes model under progressively and initially enlarged filtrations. It is assumed that the information available from the market is modelled by Brownian filtrations either progressively or initially enlarged with the random times at which the underlying process attains its global maximum or minimum, that is, the last hitting times for the underlying risky asset price of its running maximum or minimum over the infinite time interval, which are supposed to be progressively observed by the holders of the contracts. We show that the optimal exercise times are the first times at which the asset price process reaches certain lower or upper stochastic boundaries depending on the current values of its running maximum or minimum depending on the occurrence of the random times of the global maximum or minimum of the risky asset price process. The proof is based on the reduction of the original necessarily three-dimensional optimal stopping problems to the associated free-boundary problems and their solutions by means of the smooth-fit and either normal-reflection or normal-entrance conditions for the value functions at the optimal exercise boundaries and the edges of the state spaces of the processes, respectively. The talk is based on a joint work with Libo Li (Sydney).",
+        "bio": "N/A"
+      },
+      {
+        "seminar_title": "Freezing and satisfiability in random integer programs",
+        "date": "05-Nov-26",
+        "location": "303 Mudd",
+        "time": "01:10 PM - 02:10 PM",
+        "speaker": "Dylan Altschuler",
+        "affiliation": "TBA",
+        "abstract": "We study a model of a random centrally symmetric polytope and ask about the existence of points in the polytope with non-zero, integer coordinates. Our main results are the location of a sharp threshold for the existence of these integer points, a characterization of the typical empirical distribution of their coordinates, and showing that near the feasibility threshold these integer points are almost always totally isolated --- at linear Hamming distance to the nearest other integer point in the polytope. This is joint work with Ruben Ascoli and Will Perkins (https://arxiv.org/abs/2610.14085)",
+        "bio": "N/A"
+      },
+      {
+        "seminar_title": "Spectral Pretraining in High Dimensions: From Bayesian Computation to Semiparametric Learning",
+        "date": "29-Oct-26",
+        "location": "303 Mudd",
+        "time": "01:10 PM - 02:10 PM",
+        "speaker": "David Dunson",
+        "affiliation": "TBA",
+        "abstract": "High-dimensional factor models are widely used to learn latent structure, reduce dimension, and support prediction in modern scientific data. Their flexibility comes with a major computational challenge: MCMC algorithms can be slow, while generic mean-field variational approximations can provide a poor representation. This talk develops the idea of factor pretraining: use the high-dimensional geometry of the observed data to rapidly identify the low-dimensional structure that matters for subsequent inference. I will begin with work on parametric Bayesian factor models, where pretraining leads to striking computational gains and strong theoretical guarantees, while substantially improving on mean-field variational approximations. My focus will then shift to our recent work on semiparametric factor models with an unknown latent factor distribution. We show that remarkably a simple two stage spectral estimation-based approach has oracle performance in the high-dimensional asymptotic regime, adding new insights into the literature on statistical inverse problems and blessings of dimension. I will emphasize the statistical mechanisms behind the methods, the role of high dimensionality as a source of information rather than merely a computational burden, and applications in genomics, biodiversity, and personalized medicine.",
+        "bio": "N/A"
+      },
+      {
+        "seminar_title": "Mean-field and continuum Limits for Network Dynamics",
+        "date": "22-Oct-26",
+        "location": "303 Mudd",
+        "time": "01:10 PM - 02:10 PM",
+        "speaker": "Christian Kuehn",
+        "affiliation": "TBA",
+        "abstract": "Many complex systems arising in epidemiology, neuroscience, engineering, economics, and social dynamics are naturally described as large interacting networks. Understanding their collective behavior requires mathematical frameworks that connect finite-dimensional network models with infinite-dimensional continuum descriptions. This talk first discusses recent developments in mean-field and continuum limit theory for network dynamical systems, using kuramoto-type synchronization models as a guiding example. Starting from classical mean-field limits and their associated Vlasov equations, we discuss how networkd structure can be incorporated through graph limit objects such as graphons and how these ideas extend to a more general operator-theoretic framework based on graphops and measure-valued network descriptions. Particular emphasis is placed on measure-theoretic approaches that enable the treatment of network architectures. Then we examine dynamical consequences of these limits, including bifurcations and synchronization transitions in higher-order Kuramoto systems, where polyadic interactions can induce qualitative changes from smooth to explosive collective behavior.",
+        "bio": "N/A"
+      },
+      {
+        "seminar_title": "Diffusion approximation to Schr\u201dodinger bridges and the convergence of entropic potentials",
+        "date": "15-Oct-26",
+        "location": "903 SSW",
+        "time": "04:10 PM - 05:25 PM",
+        "speaker": "Soumik Pal",
+        "affiliation": "TBA",
+        "abstract": "Consider the Monge-Kantorovich optimal transport problem between two Euclidean densities \u03bc and \u03bd with quadratic cost. The \u03b5-Schr\u00f6dinger bridge is the solution to the entropic regularized problem with regularization parameter \u03b5. As such, this is a solution of an optimization problem on the space of all joint densities with prescribed marginals \u03bc and \u03bd. Schr\u00f6dinger bridges are computationally tractable but rarely explicit, instead given as a solution of a pair of fixed point equations. However, they are frequently used, for small values of \u03b5, as an approximation to the optimal solution of the Monge-Kantorovich problem. To understand the errors of this approximation, it helps to ask if there are good explicit probabilistic approximations that hold as \u03b5 goes to zero. We discuss such approximations in terms of a family of diffusions, called the Mirror Langevin diffusions. This gives the following striking consequence. The \u03b5-entropic Brenier map is defined as the conditional expectation of the second coordinate given the first under the \u03b5-Schr\u00f6dinger bridge. It follows from our aproximation that, under appropriate assumptions, the difference between the \u03b5-entropic Brenier map and the Brenier map is equal to \u03b5 times one-half of the gradient of log \u03bc plus an error that is o(\u03b5) in L2(\u03bc). This expansion holds irrespective of the second marginal \u03bd and the joint coupling.",
+        "bio": "N/A"
+      },
+      {
+        "seminar_title": "Optimal Transport for Degenerate Gaussian Measures",
+        "date": "08-Oct-26",
+        "location": "303 Mudd",
+        "time": "01:10 PM - 02:10 PM",
+        "speaker": "Ho Yun",
+        "affiliation": "TBA",
+        "abstract": "Many theorems in optimal transport rely on Brenier\u2019s theorem, which assumes the absolute continuity of the initial measure. But what happens when this assumption breaks down? We investigate this question focusing on Gaussian measures in a Hilbert space setting. More precisely, how do we transport Gaussian measures when their covariance operators are singular or degenerate? Without requiring any regularity or non-degeneracy assumptions, we explicitly characterize both the Monge and Kantorovich solutions, alongside the dynamic 2-Wasserstein geodesics and particle dynamics. Furthermore, we explore the entropic counterpart of this problem, revealing that optimal entropic couplings act as a precise spectral shrinkage of the correlation operator, analogous to Ridge regression.",
+        "bio": "N/A"
+      },
+      {
+        "seminar_title": "Conditional formulation of Gaussian systems on spatial networks with irregularly distributed points",
+        "date": "01-Oct-26",
+        "location": "303 Mudd",
+        "time": "01:10 PM - 02:10 PM",
+        "speaker": "Debashis Mondal",
+        "affiliation": "TBA",
+        "abstract": "In this talk I develop a mathematical and statistical framework for analyzing spatial systems on irregularly distributed point locations. Using conditional formulations, this framework constructs Gaussian systems on spatial networks with symmetric weights for both stationary and non-stationary point processes. The framework associates these systems with reversible Markov chains and, through Kipnis--Varadhan invariance principles, establishes geostatistical scaling limits that recover the de Wijs process or Gaussian free field under stationary sampling and generalize to more complex limits under inhomogeneous sampling. The framework further studies convergence through Beurling--Deny decomposition, the effects of non-uniform sampling on limiting fields, and normalization procedures based on Hungarian embeddings, Sinkhorn normalization, and density correction for restoring canonical limits. It also enables scalable matrix-free computation, REML estimation, conditional simulation, spatial prediction, and sampling-invariant inference on large irregular spatial networks, for which there is currently little parallel in the geostatistical literature. The talk concludes with applications to mapping soil organic carbon in Tanzania, reconstructing global seawater oxygen isotope fields, and analyzing leukemia survival data from northwest England. This is joint work with postdoctoral scholar Subhrajyoty Roy.",
+        "bio": "N/A"
+      },
+      {
+        "seminar_title": "Computational and Learning Algorithms for Ergodic Risk Sensitive Control of Markov Chains and Diffusions",
+        "date": "24-Sep-26",
+        "location": "303 Mudd",
+        "time": "01:10 PM - 02:10 PM",
+        "speaker": "Guodong Pang",
+        "affiliation": "TBA",
+        "abstract": "In this talk, I will present some recent developments of relative value iteration (RVI) algorithms and the associated Q-learning algorithms for ergodic risk sensitive control (ERSC) of Markov chains and diffusions. I will first present the new Jacobi-like RVI algorithms for ERSC of discrete-time Markov chains and discuss their geometric rate of convergence. They are motivated by stochastic exponential shortest path problems, and require establishing local contraction properties for the risk-sensitive Bellman-type operators and local bi-Lipschitz continuity of their fixed points. I will then present the entropy-based Q-learning algorithms corresponding to the existing and Jacobi-like RVI algorithms for ERSC of Markov chains. I will discuss the convergence of these learning algorithms by exploiting the multi-timescale stochastic approximations for the coupled iterates. Finally, I will discuss the exponential rates of convergence of the RVI algorithms for ergodic control problems of diffusions. The RVI algorithms solve the associated nonlinear PDEs given an initial value function, but their rates of convergence have remained open. We propose discrete-time implementations for the RVI algorithms based on the PDEs, allowing the iterates to be explicitly expressed as recursive systems via the associated Markov kernels. These representations enable us to exploit probabilistic techniques from the theory of convergence of Markov processes to establish exponential rates of convergence. (This is joint work with Sumith Reddy Anugu and Nicola Sassone.)",
+        "bio": "N/A"
       }
     ]
   },
