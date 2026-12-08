@@ -4,74 +4,54 @@
     "series": "Econ and PoliSci Seminar Series",
     "entries": [
       {
-        "seminar_title": "Who Marries Whom, and Who Marries at All? Education, Sex Ratios, and Marital Surplus in China",
-        "date": "07-Dec-26",
+        "seminar_title": "To be announced.",
+        "date": "08-Dec-26",
+        "location": "1102 IAB",
+        "time": "11:00a-12:00p",
+        "speaker": "Grace Chuan",
+        "affiliation": "Columbia University",
+        "abstract": "To be announced.",
+        "bio": "PhD Student in Economics"
+      },
+      {
+        "seminar_title": "To be announced.",
+        "date": "08-Dec-26",
+        "location": "IAB 1120",
+        "time": "2:45p-3:45p",
+        "speaker": "Hugo Lhuillier",
+        "affiliation": "Columbia University",
+        "abstract": "To be announced.",
+        "bio": "Assistant Professor of Economics"
+      },
+      {
+        "seminar_title": "To be announced.",
+        "date": "08-Dec-26",
         "location": "1101 IAB",
-        "time": "11:30a-12:10p",
-        "speaker": "Piper (Jing) Wang",
-        "affiliation": "Columbia University",
-        "abstract": "Who Marries Whom, and Who Marries at All? Education, Sex Ratios, and Marital Surplus in China",
-        "bio": "PhD Student in Economics"
-      },
-      {
-        "seminar_title": "Learning through Job Search: Endogenous Choice Set Formation and Labor Market Power",
-        "date": "07-Dec-26",
-        "location": "1101 IAB",
-        "time": "12:10p-1:00p",
-        "speaker": "Gina Markov",
-        "affiliation": "Columbia University",
-        "abstract": "Learning through Job Search: Endogenous Choice Set Formation and Labor Market Power",
-        "bio": "PhD Student in Economics"
-      },
-      {
-        "seminar_title": "The Division of Surplus and the Burden of Proof",
-        "date": "07-Dec-26",
-        "location": "K820",
-        "time": "1:00p-2:15p",
-        "speaker": "Deniz Kattwinkel",
-        "affiliation": "University College London, University of London",
-        "abstract": "A principal and an agent divide a surplus whose size is known only to the agent. The agent decides how much to reveal initially. Both parties can acquire costly evidence to verify the surplus. The agent's liability is bounded by the revealed surplus. The principal commits to their own acquisition-effort and to transfers contingent on who provides evidence. With these instruments, the principal simultaneously motivates the agent to reveal the surplus and to acquire evidence. We characterize optimal mechanisms using a novel technique that is based on reforming existing mechanisms and orders the instruments. It applies to related multi-instrument problems.",
-        "bio": "Associate Professor of Economics"
-      },
-      {
-        "seminar_title": "Reliability, Density, and the Value of a Public Charger",
-        "date": "07-Dec-26",
-        "location": "IAB 405A",
-        "time": "1:00p-2:00p",
-        "speaker": "Hasti Hemati",
-        "affiliation": "N/A",
-        "abstract": "With a fixed budget for public EV charging, should policy build more chargers or keep existing ones working? The answer depends on what happens when a charger fails. Using daily data on almost all U.S. public fast chargers from 2024 to 2026, I show that downtime is common and mostly unpredictable. I treat isolated outages as shocks and estimate how much lost charging moves to nearby stations. An outage removes about 94% of a day's attempts at the failed station, and only about one third of these is recaptured , mostly by the same network. Recapture is higher when nearby chargers have spare capacity.",
-        "bio": "N/A"
-      },
-      {
-        "seminar_title": "Calibration Against Misspecification",
-        "date": "07-Dec-26",
-        "location": "N/A",
-        "time": "1:00p-1:30p",
-        "speaker": "Valentin Winkler",
-        "affiliation": "Columbia University",
-        "abstract": "Calibration Against Misspecification",
-        "bio": "PhD Student in Economics"
-      },
-      {
-        "seminar_title": "Bilateral Tariffs, Factor Proportions, and Third-Country Spillovers",
-        "date": "07-Dec-26",
-        "location": "N/A",
-        "time": "1:30p-2:00p",
-        "speaker": "Haotian (Hao) Jiang",
-        "affiliation": "Columbia University",
-        "abstract": "Bilateral Tariffs, Factor Proportions, and Third-Country Spillovers",
-        "bio": "PhD Student in Economics"
-      },
-      {
-        "seminar_title": "How Common Is Revenue-Oriented Policing? Fines, Race, and Representation in U.S. Cities",
-        "date": "07-Dec-26",
-        "location": "IAB 1512",
         "time": "4:15p-5:30p",
-        "speaker": "Patricia Kirkland",
+        "speaker": "Joel Flynn",
+        "affiliation": "Yale University",
+        "abstract": "To be announced.",
+        "bio": "Assistant Professor of Economics"
+      },
+      {
+        "seminar_title": "Prospectus Defense (Closed)",
+        "date": "09-Dec-26",
+        "location": "N/A",
+        "time": "1:00p-2:00p",
+        "speaker": "Isabella Di Filippo",
         "affiliation": "Columbia University",
-        "abstract": "A decade after the Justice Department\u2019s Ferguson report, scholars and advocates have described a criminal legal system that funds local government by extracting fines and fees from Black and low-income residents. We assess how widespread this practice is and whether descriptive representation constrains it. Drawing on public finance and mayoral election data for 578 U.S. cities spanning 1977 to 2022, we find that heavy reliance on fines is less common than prominent accounts suggest. However, revenue from fines is higher in cities with larger Black populations. Using close elections, we find little evidence that electing a Black mayor reduces revenue from fines and forfeitures. To move beyond city budget totals, we assemble an original dataset of more than 126,000 court docket sheets from Philadelphia and ten randomly sampled Pennsylvania counties. Black and Hispanic residents receive more citations and fines per capita than White residents. Descriptively, Black residents receive fewer citations and fines per capita in municipalities with at least one nonwhite council member. Taken together, our results suggest that while revenue-oriented policing is concentrated in relatively few cities, racial disparities in who pays fines can be widespread, and individual-level enforcement data may reveal effects of representation that city-level revenue totals obscure.",
-        "bio": "Assistant Professor of International and Public Affairs"
+        "abstract": "Prospectus Defense (Closed)",
+        "bio": "PhD Student in Economics"
+      },
+      {
+        "seminar_title": "Prospectus Defense",
+        "date": "09-Dec-26",
+        "location": "1101 IAB",
+        "time": "1:00p-2:00p",
+        "speaker": "Jay Sun",
+        "affiliation": "Columbia University",
+        "abstract": "Prospectus Defense",
+        "bio": "PhD Student in Economics"
       }
     ]
   },
@@ -87,7 +67,7 @@
         "speaker": "Javier G\u00f3mez-Serrano",
         "affiliation": "Brown University",
         "abstract": "Machine learning is transforming mathematical discovery, enabling advances on longstanding open problems. This talk explores two complementary approaches illustrating different [\u2026]",
-        "bio": "Javier G\u00f3mez-Serrano is affiliated with Brown University."
+        "bio": "N/A"
       },
       {
         "seminar_title": "Feb. 26th COLLOQUIUM: Mohammed Abouzaid (Stanford)",
@@ -97,7 +77,7 @@
         "speaker": "Mohammed Abouzaid",
         "affiliation": "Stanford",
         "abstract": "We recently released a set of 10 mathematical statements in arxiv:2602.05192, with known ibut unpublished short human proofs (about 5 pages), and attempted to ascertain how far AI systems can [\u2026]",
-        "bio": "Mohammed Abouzaid is affiliated with Stanford."
+        "bio": "N/A"
       },
       {
         "seminar_title": "Feb. 9th COLLOQUIUM: Aaron Landesman (Harvard)",
@@ -106,8 +86,8 @@
         "time": "4:30 \u2013 5:30PM",
         "speaker": "Aaron Landesman",
         "affiliation": "Harvard",
-        "abstract": "The inverse Galois problem, a foundational question in number theory, asks whether every finite group G can be realized as the Galois group of a field extension of the rational numbers. Malle\u2019s conjecture is a [\u2026]",
-        "bio": "Aaron Landesman is affiliated with Harvard."
+        "abstract": "The inverse Galois problem, a foundational question in number theory, asks whether every finite group $G$ can be realized as the Galois group of a field extension of the rational numbers. Malle\u2019s conjecture is a [\u2026]",
+        "bio": "N/A"
       },
       {
         "seminar_title": "Feb. 6th COLLOQUIUM: Denis Nesterov (ETH Zurich)",
@@ -117,7 +97,7 @@
         "speaker": "Denis Nesterov",
         "affiliation": "ETH Zurich",
         "abstract": "I will discuss a universal structure that appears in the compactification of spaces parametrizing points, maps, and vector bundles associated with a complex variety. It gives rise to numerous interesting correspondences between seemingly different geometries, shedding light [\u2026]",
-        "bio": "Denis Nesterov is affiliated with ETH Zurich."
+        "bio": "N/A"
       },
       {
         "seminar_title": "Feb. 2nd COLLOQUIUM: Lucas Mason-Brown (Texas)",
@@ -127,7 +107,7 @@
         "speaker": "Lucas Mason-Brown",
         "affiliation": "Texas",
         "abstract": "One of the most fundamental unsolved problems in representation theory is to classify the set of irreducible unitary representations of a semisimple Lie group. In this talk, I will define [\u2026]",
-        "bio": "Lucas Mason-Brown is affiliated with Texas."
+        "bio": "N/A"
       },
       {
         "seminar_title": "Jan. 30th COLLOQUIUM: Sky Cao (MIT)",
@@ -137,7 +117,7 @@
         "speaker": "Sky Cao",
         "affiliation": "MIT",
         "abstract": "Originating in physics, Yang-Mills theory has shaped many areas of modern mathematics. In my talk, I will present Yang-Mills theory in the context of probability, highlighting central questions and recent advances. In particular, [\u2026]",
-        "bio": "Sky Cao is affiliated with MIT."
+        "bio": "N/A"
       },
       {
         "seminar_title": "Nov. 13th COLLOQUIUM: Sheldon Katz (University of Illinois at Urbana-Champaign)",
@@ -147,7 +127,7 @@
         "speaker": "Sheldon Katz",
         "affiliation": "University of Illinois at Urbana-Champaign",
         "abstract": "One of the reasons why theoretical physics has spawned the development of many surprising and deep ideas of mathematics in recent decades is the presence of symmetries [\u2026]",
-        "bio": "Sheldon Katz is affiliated with the University of Illinois at Urbana-Champaign."
+        "bio": "N/A"
       },
       {
         "seminar_title": "SEPT. 3rd COLLOQUIUM: Eric Zaslow (Northwestern University)",
@@ -157,7 +137,7 @@
         "speaker": "Eric Zaslow",
         "affiliation": "Northwestern University",
         "abstract": "I will give a tour of some places in modern mathematical physics where classical combinatorial objects of discrete math arise. More specifically, I will explore how counting points (of various moduli spaces) [\u2026]",
-        "bio": "Eric Zaslow is affiliated with Northwestern University."
+        "bio": "N/A"
       },
       {
         "seminar_title": "APRIL 23rd COLLOQUIUM: Artur Avila (IMPA)",
@@ -167,7 +147,7 @@
         "speaker": "Artur Avila",
         "affiliation": "IMPA",
         "abstract": "As discovered by Poincar\u00e9 in the end of the 19th century, even small perturbations of very regular dynamical systems may display chaotic features, due to complicated interactions near a homoclinic point. [\u2026]",
-        "bio": "Artur Avila is affiliated with IMPA."
+        "bio": "N/A"
       },
       {
         "seminar_title": "MARCH 12th COLLOQUIUM: Ishan Levy (Copenhagen)",
@@ -177,7 +157,7 @@
         "speaker": "Ishan Levy",
         "affiliation": "Copenhagen",
         "abstract": "The homotopy groups of spheres classify continuous functions from an n-dimensional sphere to an m-dimensional sphere up to continuous deformation. They are of great interest as they control many classification problems [\u2026]",
-        "bio": "Ishan Levy is affiliated with Copenhagen."
+        "bio": "N/A"
       }
     ]
   }
