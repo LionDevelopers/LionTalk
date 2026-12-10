@@ -4,36 +4,6 @@
     "series": "Econ and PoliSci Seminar Series",
     "entries": [
       {
-        "seminar_title": "Prospectus Defense (Closed)",
-        "date": "09-Dec-26",
-        "location": "1101 IAB",
-        "time": "1:00p-2:00p",
-        "speaker": "Isabella Di Filippo",
-        "affiliation": "Columbia University",
-        "abstract": "This seminar details Isabella Di Filippo's closed prospectus defense.",
-        "bio": "Isabella Di Filippo is a PhD Student in Economics at Columbia University."
-      },
-      {
-        "seminar_title": "Prospectus Defense",
-        "date": "09-Dec-26",
-        "location": "1101 IAB",
-        "time": "1:00p-2:00p",
-        "speaker": "Jay Sun",
-        "affiliation": "Columbia University",
-        "abstract": "This seminar details Jay Sun's prospectus defense.",
-        "bio": "Jay Sun is a PhD Student in Economics at Columbia University."
-      },
-      {
-        "seminar_title": "Parents' Earnings and the Returns to Universal Pre-Kindergarten",
-        "date": "09-Dec-26",
-        "location": "1101 IAB",
-        "time": "4:10p-5:30p",
-        "speaker": "Seth Zimmerman",
-        "affiliation": "Yale University",
-        "abstract": "This paper asks whether universal pre-kindergarten (UPK) programs can increase parental earnings and, if so, how much these gains affect the economic returns to UPK. Using admissions lotteries for an extended-day UPK program in New Haven, Connecticut, we find that UPK enrollment increases childcare coverage to span the workday and raises parents\u2019 earnings by 21.7% during pre-kindergarten. Gains persist for at least six years. We find little evidence of effects on children\u2019s academic and behavioral outcomes during elementary and middle school. Combining these results, we demonstrate that tax revenues from parents\u2019 earnings gains reduce the net government costs of UPK by 90% relative to estimates that ignore gains for parents. Overall, we estimate that each dollar spent yields $10 in benefits. Our findings demonstrate the potential of UPK programs that combine quality education with full-day childcare and underscore the importance of thinking about parents when designing and evaluating early-childhood policies.",
-        "bio": "Seth Zimmerman is the Eli and Edythe Broad Professor of Economics, Education, and Management at Yale University."
-      },
-      {
         "seminar_title": "Are workers moving to high-wage regions?",
         "date": "10-Dec-26",
         "location": "1101 IAB",
@@ -41,7 +11,7 @@
         "speaker": "Tatjana Kleineberg",
         "affiliation": "The World Bank",
         "abstract": "Internal migration has long been regarded as an engine of economic development. We ask whether observed migration flows have been sufficiently large and directed to meaningfully impact aggregate growth. We construct a new regional dataset integrating wage information with migration flows, across a large cross-section of countries over six decades. Globally, by age 40, approximately 20% of individuals reside outside their region of birth, and internal migration rises with economic development. Migration generally flows toward higher-wage regions, but nearly one-third of movers relocate to lower-wage areas. Assuming regional wage differences reflect productivity gaps, we find that observed migration raised GDP per capita by only 1\u20133%. Adding curvature in local labor demand increases realized gains modestly but caps future potential gains.",
-        "bio": "Tatjana Kleineberg is affiliated with the Development Research Group at The World Bank."
+        "bio": "Development Research Group"
       },
       {
         "seminar_title": "Trade Credit and Supply Chain Fragility",
@@ -50,8 +20,58 @@
         "time": "10:00a-11:00a",
         "speaker": "Ankit Bhutani",
         "affiliation": "Columbia University",
-        "abstract": "This seminar covers the topic of Trade Credit and Supply Chain Fragility.",
-        "bio": "Ankit Bhutani is a PhD Candidate in Economics at Columbia University."
+        "abstract": "N/A",
+        "bio": "PhD Candidate in Economics"
+      },
+      {
+        "seminar_title": "Academic Accommodations, Strategic Take-Up, and Displacement",
+        "date": "14-Dec-26",
+        "location": "1101 IAB",
+        "time": "11:30a-12:10p",
+        "speaker": "Bailey Kraus",
+        "affiliation": "Columbia University",
+        "abstract": "N/A",
+        "bio": "PhD Student in Economics"
+      },
+      {
+        "seminar_title": "The Dynamics of Bank Mergers",
+        "date": "14-Dec-26",
+        "location": "1101 IAB",
+        "time": "12:10p-12:50p",
+        "speaker": "Antoine Chapel",
+        "affiliation": "Columbia University",
+        "abstract": "N/A",
+        "bio": "PhD Student in Economics"
+      },
+      {
+        "seminar_title": "Interest Rates, Asset Prices, and the Cost of a Child",
+        "date": "14-Dec-26",
+        "location": "N/A",
+        "time": "1:00p-1:45p",
+        "speaker": "Evgeniia Lambrinaki",
+        "affiliation": "Columbia University",
+        "abstract": "N/A",
+        "bio": "PhD Student in Economics"
+      },
+      {
+        "seminar_title": "The Social Return to Firm Expansion: Markups, Attention, and Knowledge",
+        "date": "14-Dec-26",
+        "location": "N/A",
+        "time": "1:45p-2:30p",
+        "speaker": "Manuel Taboada",
+        "affiliation": "Columbia University",
+        "abstract": "N/A",
+        "bio": "PhD Student in Economics"
+      },
+      {
+        "seminar_title": "Women, Men, and Polya Urns. Underrepresentation at Equal Talent without Discrimination",
+        "date": "15-Dec-26",
+        "location": "Room 707",
+        "time": "12:15p-1:30p",
+        "speaker": "Alessandra Casella",
+        "affiliation": "Columbia University",
+        "abstract": "N/A",
+        "bio": "Professor of Economics and Political Science"
       }
     ]
   },
