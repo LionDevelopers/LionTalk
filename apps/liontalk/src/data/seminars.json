@@ -4,33 +4,13 @@
     "series": "Econ and PoliSci Seminar Series",
     "entries": [
       {
-        "seminar_title": "Are workers moving to high-wage regions?",
-        "date": "10-Dec-26",
-        "location": "1101 IAB",
-        "time": "4:10p-5:25p",
-        "speaker": "Tatjana Kleineberg",
-        "affiliation": "The World Bank",
-        "abstract": "Internal migration has long been regarded as an engine of economic development. We ask whether observed migration flows have been sufficiently large and directed to meaningfully impact aggregate growth. We construct a new regional dataset integrating wage information with migration flows, across a large cross-section of countries over six decades. Globally, by age 40, approximately 20% of individuals reside outside their region of birth, and internal migration rises with economic development. Migration generally flows toward higher-wage regions, but nearly one-third of movers relocate to lower-wage areas. Assuming regional wage differences reflect productivity gaps, we find that observed migration raised GDP per capita by only 1\u20133%. Adding curvature in local labor demand increases realized gains modestly but caps future potential gains.",
-        "bio": "Development Research Group"
-      },
-      {
-        "seminar_title": "Trade Credit and Supply Chain Fragility",
-        "date": "11-Dec-26",
-        "location": "IAB 1101",
-        "time": "10:00a-11:00a",
-        "speaker": "Ankit Bhutani",
-        "affiliation": "Columbia University",
-        "abstract": "N/A",
-        "bio": "PhD Candidate in Economics"
-      },
-      {
         "seminar_title": "Academic Accommodations, Strategic Take-Up, and Displacement",
         "date": "14-Dec-26",
         "location": "1101 IAB",
         "time": "11:30a-12:10p",
         "speaker": "Bailey Kraus",
         "affiliation": "Columbia University",
-        "abstract": "N/A",
+        "abstract": "Academic Accommodations, Strategic Take-Up, and Displacement",
         "bio": "PhD Student in Economics"
       },
       {
@@ -40,7 +20,7 @@
         "time": "12:10p-12:50p",
         "speaker": "Antoine Chapel",
         "affiliation": "Columbia University",
-        "abstract": "N/A",
+        "abstract": "The Dynamics of Bank Mergers",
         "bio": "PhD Student in Economics"
       },
       {
@@ -50,7 +30,7 @@
         "time": "1:00p-1:45p",
         "speaker": "Evgeniia Lambrinaki",
         "affiliation": "Columbia University",
-        "abstract": "N/A",
+        "abstract": "Interest Rates, Asset Prices, and the Cost of a Child",
         "bio": "PhD Student in Economics"
       },
       {
@@ -60,8 +40,18 @@
         "time": "1:45p-2:30p",
         "speaker": "Manuel Taboada",
         "affiliation": "Columbia University",
-        "abstract": "N/A",
+        "abstract": "The Social Return to Firm Expansion: Markups, Attention, and Knowledge",
         "bio": "PhD Student in Economics"
+      },
+      {
+        "seminar_title": "Earth science from space: risks and opportunities in the current era",
+        "date": "14-Dec-26",
+        "location": "801 IAB",
+        "time": "3:10p-4:40p",
+        "speaker": "Makenzie Lystrup",
+        "affiliation": "Environmental Defense Fund",
+        "abstract": "Earth science from space: risks and opportunities in the current era",
+        "bio": "Chief Technology Officer"
       },
       {
         "seminar_title": "Women, Men, and Polya Urns. Underrepresentation at Equal Talent without Discrimination",
@@ -70,8 +60,18 @@
         "time": "12:15p-1:30p",
         "speaker": "Alessandra Casella",
         "affiliation": "Columbia University",
-        "abstract": "N/A",
+        "abstract": "Women, Men, and Polya Urns. Underrepresentation at Equal Talent without Discrimination",
         "bio": "Professor of Economics and Political Science"
+      },
+      {
+        "seminar_title": "Prospectus Defense",
+        "date": "16-Dec-26",
+        "location": "1101 IAB",
+        "time": "1:00p-2:00p",
+        "speaker": "Tianling Luo",
+        "affiliation": "Columbia University",
+        "abstract": "Prospectus Defense",
+        "bio": "PhD Student in Economics"
       }
     ]
   },
