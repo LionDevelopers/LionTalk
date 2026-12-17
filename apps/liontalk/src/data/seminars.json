@@ -4,24 +4,14 @@
     "series": "Econ and PoliSci Seminar Series",
     "entries": [
       {
-        "seminar_title": "Prospectus Defense",
-        "date": "16-Dec-26",
-        "location": "1101 IAB",
-        "time": "1:00p-2:00p",
-        "speaker": "Tianling Luo",
+        "seminar_title": "Alternative Computational Formulations for Testing Discrete-Choice Random Utility Models: Half-Space and Network-Flow Formulations",
+        "date": "12-Jan-27",
+        "location": "IAB 1128",
+        "time": "12:00p-2:00p",
+        "speaker": "Arya Gadage",
         "affiliation": "Columbia University",
-        "abstract": "Prospectus Defense",
-        "bio": "PhD Student in Economics, Columbia University"
-      },
-      {
-        "seminar_title": "Prospectus Defense (Closed)",
-        "date": "16-Dec-26",
-        "location": "N/A",
-        "time": "1:00p-2:00p",
-        "speaker": "Xiangru Li",
-        "affiliation": "Columbia University",
-        "abstract": "Prospectus Defense (Closed)",
-        "bio": "PhD Student in Economics, Columbia University"
+        "abstract": "This paper develops computational algorithms for testing discrete-choice random utility models (RUMs). The set of RUM-consistent choice probabilities forms a polytope, and existing computational methods rely on its vertex representation. We exploit alternative half-space (Block\u2013Marschak inequalities) and network-flow representations to develop algorithms based on the alternating direction method of multipliers and column generation. We also develop a network-flow formulation for random utility models in the consumption-budget setting. Our algorithms are better suited to GPU implementation than existing vertex-based methods. We establish convergence guarantees and provide optimality certificates for all proposed algorithms. In numerical experiments, our algorithms achieve 100\u2013600\u00d7 speedups over existing methods.",
+        "bio": "Pre Doctoral Fellow"
       },
       {
         "seminar_title": "To be announced.",
@@ -31,7 +21,7 @@
         "speaker": "Gina Markov",
         "affiliation": "Columbia University",
         "abstract": "To be announced.",
-        "bio": "PhD Student in Economics, Columbia University"
+        "bio": "PhD Student in Economics"
       },
       {
         "seminar_title": "To be announced",
@@ -41,7 +31,7 @@
         "speaker": "Eric Verhoogen",
         "affiliation": "Columbia University",
         "abstract": "To be announced",
-        "bio": "Professor, Department of Economics and School of International and Public Affairs, Columbia University"
+        "bio": "Professor, Department of Economics and School of International and Public Affairs"
       },
       {
         "seminar_title": "To be announced.",
@@ -51,7 +41,27 @@
         "speaker": "Dorothy WS Ting",
         "affiliation": "Columbia University",
         "abstract": "To be announced.",
-        "bio": "PhD Student in Economics, Columbia University"
+        "bio": "PhD Student in Economics"
+      },
+      {
+        "seminar_title": "To be announced.",
+        "date": "03-Feb-27",
+        "location": "N/A",
+        "time": "12:30p-1:15p",
+        "speaker": "Eric Heiser",
+        "affiliation": "Columbia University",
+        "abstract": "To be announced.",
+        "bio": "PhD Student in Economics"
+      },
+      {
+        "seminar_title": "To be announced.",
+        "date": "03-Feb-27",
+        "location": "N/A",
+        "time": "1:15p-2:00p",
+        "speaker": "Akseli Palom\u00e4ki",
+        "affiliation": "Columbia University",
+        "abstract": "To be announced.",
+        "bio": "PhD Student in Economics"
       }
     ]
   },
@@ -67,7 +77,7 @@
         "speaker": "Javier G\u00f3mez-Serrano",
         "affiliation": "Brown University",
         "abstract": "Machine learning is transforming mathematical discovery, enabling advances on longstanding open problems. This talk explores two complementary approaches illustrating different [\u2026]",
-        "bio": "N/A"
+        "bio": "Javier G\u00f3mez-Serrano"
       },
       {
         "seminar_title": "Feb. 26th COLLOQUIUM: Mohammed Abouzaid (Stanford)",
@@ -77,7 +87,7 @@
         "speaker": "Mohammed Abouzaid",
         "affiliation": "Stanford",
         "abstract": "We recently released a set of 10 mathematical statements in arxiv:2602.05192, with known ibut unpublished short human proofs (about 5 pages), and attempted to ascertain how far AI systems can [\u2026]",
-        "bio": "N/A"
+        "bio": "Mohammed Abouzaid"
       },
       {
         "seminar_title": "Feb. 9th COLLOQUIUM: Aaron Landesman (Harvard)",
@@ -87,7 +97,7 @@
         "speaker": "Aaron Landesman",
         "affiliation": "Harvard",
         "abstract": "The inverse Galois problem, a foundational question in number theory, asks whether every finite group $G$ can be realized as the Galois group of a field extension of the rational numbers. Malle\u2019s conjecture is a [\u2026]",
-        "bio": "N/A"
+        "bio": "Aaron Landesman"
       },
       {
         "seminar_title": "Feb. 6th COLLOQUIUM: Denis Nesterov (ETH Zurich)",
@@ -97,7 +107,7 @@
         "speaker": "Denis Nesterov",
         "affiliation": "ETH Zurich",
         "abstract": "I will discuss a universal structure that appears in the compactification of spaces parametrizing points, maps, and vector bundles associated with a complex variety. It gives rise to numerous interesting correspondences between seemingly different geometries, shedding light [\u2026]",
-        "bio": "N/A"
+        "bio": "Denis Nesterov"
       },
       {
         "seminar_title": "Feb. 2nd COLLOQUIUM: Lucas Mason-Brown (Texas)",
@@ -107,7 +117,7 @@
         "speaker": "Lucas Mason-Brown",
         "affiliation": "Texas",
         "abstract": "One of the most fundamental unsolved problems in representation theory is to classify the set of irreducible unitary representations of a semisimple Lie group. In this talk, I will define [\u2026]",
-        "bio": "N/A"
+        "bio": "Lucas Mason-Brown"
       },
       {
         "seminar_title": "Jan. 30th COLLOQUIUM: Sky Cao (MIT)",
@@ -117,7 +127,7 @@
         "speaker": "Sky Cao",
         "affiliation": "MIT",
         "abstract": "Originating in physics, Yang-Mills theory has shaped many areas of modern mathematics. In my talk, I will present Yang-Mills theory in the context of probability, highlighting central questions and recent advances. In particular, [\u2026]",
-        "bio": "N/A"
+        "bio": "Sky Cao"
       },
       {
         "seminar_title": "Nov. 13th COLLOQUIUM: Sheldon Katz (University of Illinois at Urbana-Champaign)",
@@ -127,7 +137,7 @@
         "speaker": "Sheldon Katz",
         "affiliation": "University of Illinois at Urbana-Champaign",
         "abstract": "One of the reasons why theoretical physics has spawned the development of many surprising and deep ideas of mathematics in recent decades is the presence of symmetries [\u2026]",
-        "bio": "N/A"
+        "bio": "Sheldon Katz"
       },
       {
         "seminar_title": "SEPT. 3rd COLLOQUIUM: Eric Zaslow (Northwestern University)",
@@ -137,7 +147,7 @@
         "speaker": "Eric Zaslow",
         "affiliation": "Northwestern University",
         "abstract": "I will give a tour of some places in modern mathematical physics where classical combinatorial objects of discrete math arise. More specifically, I will explore how counting points (of various moduli spaces) [\u2026]",
-        "bio": "N/A"
+        "bio": "Eric Zaslow"
       },
       {
         "seminar_title": "APRIL 23rd COLLOQUIUM: Artur Avila (IMPA)",
@@ -147,7 +157,7 @@
         "speaker": "Artur Avila",
         "affiliation": "IMPA",
         "abstract": "As discovered by Poincar\u00e9 in the end of the 19th century, even small perturbations of very regular dynamical systems may display chaotic features, due to complicated interactions near a homoclinic point. [\u2026]",
-        "bio": "N/A"
+        "bio": "Artur Avila"
       },
       {
         "seminar_title": "MARCH 12th COLLOQUIUM: Ishan Levy (Copenhagen)",
@@ -157,7 +167,7 @@
         "speaker": "Ishan Levy",
         "affiliation": "Copenhagen",
         "abstract": "The homotopy groups of spheres classify continuous functions from an n-dimensional sphere to an m-dimensional sphere up to continuous deformation. They are of great interest as they control many classification problems [\u2026]",
-        "bio": "N/A"
+        "bio": "Ishan Levy"
       }
     ]
   }
