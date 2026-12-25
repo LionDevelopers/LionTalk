@@ -1,5 +1,81 @@
 [
   {
+    "department": "Statistics",
+    "series": "Mathematical Finance Seminar Series",
+    "entries": [
+      {
+        "seminar_title": "Traveling Waves in Equity Markets with Rank-Based Entry and Exit",
+        "date": "10-Sep-26",
+        "location": "Room 903, 1255 Amsterdam Ave.",
+        "time": "4:10 pm - 5:25 pm",
+        "speaker": "Graeme Baker",
+        "affiliation": "Columbia University",
+        "abstract": "We model equity markets using geometric Brownian particles entering and exiting at rank-dependent intensities. In the many-firm limit, the capital distribution converges uniformly to the solution of a reaction-diffusion equation with reaction term built from the intensities. Calibrated on CRSP data, the reaction term is bistable, and the long-run capital distribution is a traveling wave: we prove existence, uniqueness, and, for constant coefficients, exponential relaxation. Turnover, not drift, stabilizes the calibrated market. With volatility measured rank by rank, the wave tracks the empirical capital distribution in every decade, determines the capitalization growth of diversity-weighted portfolios, and places the market of the past 50 years just inside the boundary of the diverse phase. Turnover reclaims most of what rebalancing gains. Joint work with Caroline Smyth (Columbia College Class of 2026). Preprint: https://arxiv.org/abs/2608.27156",
+        "bio": "N/A"
+      },
+      {
+        "seminar_title": "Passive impact and internalisation in market making",
+        "date": "17-Sep-26",
+        "location": "Room 903, 1255 Amsterdam Ave.",
+        "time": "4:10 pm - 5:25 pm",
+        "speaker": "Robert Boyce",
+        "affiliation": "Imperial",
+        "abstract": "Modern algorithmic market making faces an inherent trade-off between risk management and various forms of market impact. We first derive a model of passive market impact from microscopic principles that can be solved in closed form. Moreover, dealers in the FX market increasingly offer access to internal liquidity pools, which, in addition to providing clients with an alternative means of execution, can create further opportunities for risk management. We proceed to model and investigate these opportunities and observe that passive impact arises endogenously in such a model. These models are calibrated with FX and equities market data.",
+        "bio": "N/A"
+      },
+      {
+        "seminar_title": "Schr\u00f6dinger bridge with transport relaxation",
+        "date": "24-Sep-26",
+        "location": "Room 903, 1255 Amsterdam Ave.",
+        "time": "4:10 pm - 5:25 pm",
+        "speaker": "Luhao Zhang",
+        "affiliation": "Johns Hopkins",
+        "abstract": "Motivated by modern machine learning applications where we only have access to empirical measures constructed from finite samples, we relax the marginal constraints of the classical Schr\u00f6dinger bridge problem by penalizing the transport cost between the bridge's marginals and the prescribed marginals. We derive a duality formula for this transport-relaxed bridge and demonstrate that it reduces to a finite-dimensional concave optimization problem when the prescribed marginals are discrete and the reference distribution is absolutely continuous. We establish the existence and uniqueness of solutions for both the primal and dual problems. Moreover, as the penalty blows up, we characterize the limiting bridge as the solution to a discrete Schr\u00f6dinger bridge problem and identify a leading-order logarithmic divergence. Finally, we propose gradient ascent and Sinkhorn-type algorithms to numerically solve the transport-relaxed Schr\u00f6dinger bridge, establishing a linear convergence rate for both algorithms.",
+        "bio": "N/A"
+      },
+      {
+        "seminar_title": "Position building in competition: from optimal execution to Bayesian games",
+        "date": "01-Oct-26",
+        "location": "Room 903, 1255 Amsterdam Ave.",
+        "time": "4:10 pm - 5:25 pm",
+        "speaker": "Neil Chriss",
+        "affiliation": "Fixed Point Advisors",
+        "abstract": "When a hedge fund or asset manager executes trades, it does not transact into a passive market: other firms with overlapping mandates trade at the same time, and the cost of trading depends on the aggregate of all participants. Classical optimal-execution theory assumes a single trader trading into a market with no competing forces at work; in real markets this assumption is wrong. We develop a unified game-theoretic theory of position building in competition: explicit equilibrium strategies for any number of traders, a method for incorporating real-world constraints, and an extension to situations where firms hold private beliefs about the other firms' trading plans. The result is a quantitative basis for how investors should trade against competitors and a common framework for strategic interaction in financial markets.",
+        "bio": "N/A"
+      },
+      {
+        "seminar_title": "Diffusion approximation to Schr\"{o}dinger bridges and the convergence of entropic potentials",
+        "date": "15-Oct-26",
+        "location": "Room 903, 1255 Amsterdam Ave.",
+        "time": "4:10 pm - 5:25 pm",
+        "speaker": "Soumik Pal",
+        "affiliation": "University of Washington",
+        "abstract": "Consider the Monge-Kantorovich optimal transport problem between two Euclidean densities \u03bc and \u03bd with quadratic cost. The \u03b5-Schr\"{o}dinger bridge is the solution to the entropic regularized problem with regularization parameter \u03b5. As such, this is a solution of an optimization problem on the space of all joint densities with prescribed marginals \u03bc and \u03bd. Schr\textquotedblleft odinger bridges are computationally tractable but rarely explicit, instead given as a solution of a pair of fixed point equations. However, they are frequently used, for small values of \u03b5, as an approximation to the optimal solution of the Monge-Kantorovich problem. To understand the errors of this approximation, it helps to ask if there are good explicit probabilistic approximations that hold as \u03b5 goes to zero. We discuss such approximations in terms of a family of diffusions, called the Mirror Langevin diffusions. This gives the following striking consequence. The \u03b5-entropic Brenier map is defined as the conditional expectation of the second coordinate given the first under the \u03b5-Schr\"{o}dinger bridge. It follows from our aproximation that, under appropriate assumptions, the difference between the \u03b5-entropic Brenier map and the Brenier map is equal to \u03b5 times one-half of the gradient of log\u03bc plus an error that is o(\\(eps\\)) in L2(\u03bc). This expansion holds irrespective of the second marginal \u03bd and the joint coupling.",
+        "bio": "N/A"
+      },
+      {
+        "seminar_title": "Decentralized Bandit Learning in Markov Games",
+        "date": "22-Oct-26",
+        "location": "Room 903, 1255 Amsterdam Ave.",
+        "time": "4:10 pm - 5:25 pm",
+        "speaker": "Mete Soner",
+        "affiliation": "Princeton",
+        "abstract": "In this talk, I will consider a discounted infinite-horizon, general-sum Markov game with continuous actions in discrete time. Agents observe the public state and only their own realized rewards. They know neither their reward functions nor the transition probabilities, do not observe other agents\u2019 actions, and need not even know that other agents are present. I will then outline an algorithm in which agents estimate their value functions as in reinforcement learning and update their controls by gradient descent, estimating the required pseudo-gradient through simultaneous perturbation stochastic approximation based on their private observations. Under strong monotonicity of the negative running-reward gradients and sufficiently small time steps, the algorithm converges almost surely to the unique stationary Markov perfect equilibrium. I will also outline the stochastic approximation proof, discuss the finite-horizon version, and present a convergence rate. This is joint work with Felix H\u00f6fer of the University of Chicago.",
+        "bio": "N/A"
+      },
+      {
+        "seminar_title": "Incomplete Market Equilibrium under Social Comparisons",
+        "date": "29-Oct-26",
+        "location": "Room 903, 1255 Amsterdam Ave.",
+        "time": "4:10 pm - 5:25 pm",
+        "speaker": "Marko Weber",
+        "affiliation": "NUS",
+        "abstract": "We study how social comparisons shape asset prices in an incomplete-market economy with uninsurable income risk. Agents are heterogeneous in preferences, endowments, and in the weights they place on the consumption of others. Using a mean-field game framework with a directed network described by a finite-rank kernel, we derive in closed form the equilibrium interest rate, stock price, and individual consumption and portfolio policies. A social multiplier matrix captures how network interactions reallocate risk across agents. When the comparison network is not too strongly self-reinforcing, social comparisons reduce the market price of hedgeable risk by raising the effective risk tolerance of the economy, as consumption and social reference benchmarks co-move with common shocks. The network structure governing social comparisons determines whether the precautionary-savings motive induced by unhedgeable risk is amplified or mitigated. If all agents exert the same influence on others and are equally sensitive to the rest of the system, as in a doubly stochastic comparison network, the specific network topology does not affect equilibrium prices.",
+        "bio": "N/A"
+      }
+    ]
+  },
+  {
     "department": "Economics and Politics",
     "series": "Econ and PoliSci Seminar Series",
     "entries": [
@@ -11,7 +87,7 @@
         "speaker": "Arya Gadage",
         "affiliation": "Columbia University",
         "abstract": "This paper develops computational algorithms for testing discrete-choice random utility models (RUMs). The set of RUM-consistent choice probabilities forms a polytope, and existing computational methods rely on its vertex representation. We exploit alternative half-space (Block\u2013Marschak inequalities) and network-flow representations to develop algorithms based on the alternating direction method of multipliers and column generation. We also develop a network-flow formulation for random utility models in the consumption-budget setting. Our algorithms are better suited to GPU implementation than existing vertex-based methods. We establish convergence guarantees and provide optimality certificates for all proposed algorithms. In numerical experiments, our algorithms achieve 100\u2013600\u00d7 speedups over existing methods.",
-        "bio": "Pre Doctoral Fellow"
+        "bio": "Pre Doctoral Fellow Columbia University"
       },
       {
         "seminar_title": "To be announced.",
@@ -21,7 +97,7 @@
         "speaker": "Gina Markov",
         "affiliation": "Columbia University",
         "abstract": "To be announced.",
-        "bio": "PhD Student in Economics"
+        "bio": "PhD Student in Economics Columbia University"
       },
       {
         "seminar_title": "To be announced",
@@ -31,7 +107,7 @@
         "speaker": "Eric Verhoogen",
         "affiliation": "Columbia University",
         "abstract": "To be announced",
-        "bio": "Professor, Department of Economics and School of International and Public Affairs"
+        "bio": "Professor, Department of Economics and School of International and Public Affairs Columbia University"
       },
       {
         "seminar_title": "To be announced.",
@@ -41,7 +117,7 @@
         "speaker": "Dorothy WS Ting",
         "affiliation": "Columbia University",
         "abstract": "To be announced.",
-        "bio": "PhD Student in Economics"
+        "bio": "PhD Student in Economics Columbia University"
       },
       {
         "seminar_title": "To be announced.",
@@ -51,7 +127,7 @@
         "speaker": "Eric Heiser",
         "affiliation": "Columbia University",
         "abstract": "To be announced.",
-        "bio": "PhD Student in Economics"
+        "bio": "PhD Student in Economics Columbia University"
       },
       {
         "seminar_title": "To be announced.",
@@ -61,7 +137,7 @@
         "speaker": "Akseli Palom\u00e4ki",
         "affiliation": "Columbia University",
         "abstract": "To be announced.",
-        "bio": "PhD Student in Economics"
+        "bio": "PhD Student in Economics Columbia University"
       }
     ]
   },
@@ -77,7 +153,7 @@
         "speaker": "Javier G\u00f3mez-Serrano",
         "affiliation": "Brown University",
         "abstract": "Machine learning is transforming mathematical discovery, enabling advances on longstanding open problems. This talk explores two complementary approaches illustrating different [\u2026]",
-        "bio": "Javier G\u00f3mez-Serrano (Brown University)"
+        "bio": "Javier G\u00f3mez-Serrano"
       },
       {
         "seminar_title": "Feb. 26th COLLOQUIUM: Mohammed Abouzaid (Stanford)",
@@ -87,7 +163,7 @@
         "speaker": "Mohammed Abouzaid",
         "affiliation": "Stanford",
         "abstract": "We recently released a set of 10 mathematical statements in arxiv:2602.05192, with known ibut unpublished short human proofs (about 5 pages), and attempted to ascertain how far AI systems can [\u2026]",
-        "bio": "Mohammed Abouzaid (Stanford)"
+        "bio": "Mohammed Abouzaid"
       },
       {
         "seminar_title": "Feb. 9th COLLOQUIUM: Aaron Landesman (Harvard)",
@@ -97,7 +173,7 @@
         "speaker": "Aaron Landesman",
         "affiliation": "Harvard",
         "abstract": "The inverse Galois problem, a foundational question in number theory, asks whether every finite group $G$ can be realized as the Galois group of a field extension of the rational numbers. Malle\u2019s conjecture is a [\u2026]",
-        "bio": "Aaron Landesman (Harvard)"
+        "bio": "Aaron Landesman"
       },
       {
         "seminar_title": "Feb. 6th COLLOQUIUM: Denis Nesterov (ETH Zurich)",
@@ -107,7 +183,7 @@
         "speaker": "Denis Nesterov",
         "affiliation": "ETH Zurich",
         "abstract": "I will discuss a universal structure that appears in the compactification of spaces parametrizing points, maps, and vector bundles associated with a complex variety. It gives rise to numerous interesting correspondences between seemingly different geometries, shedding light [\u2026]",
-        "bio": "Denis Nesterov (ETH Zurich)"
+        "bio": "Denis Nesterov"
       },
       {
         "seminar_title": "Feb. 2nd COLLOQUIUM: Lucas Mason-Brown (Texas)",
@@ -117,7 +193,7 @@
         "speaker": "Lucas Mason-Brown",
         "affiliation": "Texas",
         "abstract": "One of the most fundamental unsolved problems in representation theory is to classify the set of irreducible unitary representations of a semisimple Lie group. In this talk, I will define [\u2026]",
-        "bio": "Lucas Mason-Brown (Texas)"
+        "bio": "Lucas Mason-Brown"
       },
       {
         "seminar_title": "Jan. 30th COLLOQUIUM: Sky Cao (MIT)",
@@ -127,7 +203,7 @@
         "speaker": "Sky Cao",
         "affiliation": "MIT",
         "abstract": "Originating in physics, Yang-Mills theory has shaped many areas of modern mathematics. In my talk, I will present Yang-Mills theory in the context of probability, highlighting central questions and recent advances. In particular, [\u2026]",
-        "bio": "Sky Cao (MIT)"
+        "bio": "Sky Cao"
       },
       {
         "seminar_title": "Nov. 13th COLLOQUIUM: Sheldon Katz (University of Illinois at Urbana-Champaign)",
@@ -137,7 +213,7 @@
         "speaker": "Sheldon Katz",
         "affiliation": "University of Illinois at Urbana-Champaign",
         "abstract": "One of the reasons why theoretical physics has spawned the development of many surprising and deep ideas of mathematics in recent decades is the presence of symmetries [\u2026]",
-        "bio": "Sheldon Katz (University of Illinois at Urbana-Champaign)"
+        "bio": "Sheldon Katz"
       },
       {
         "seminar_title": "SEPT. 3rd COLLOQUIUM: Eric Zaslow (Northwestern University)",
@@ -147,7 +223,7 @@
         "speaker": "Eric Zaslow",
         "affiliation": "Northwestern University",
         "abstract": "I will give a tour of some places in modern mathematical physics where classical combinatorial objects of discrete math arise. More specifically, I will explore how counting points (of various moduli spaces) [\u2026]",
-        "bio": "Eric Zaslow (Northwestern University)"
+        "bio": "Eric Zaslow"
       },
       {
         "seminar_title": "APRIL 23rd COLLOQUIUM: Artur Avila (IMPA)",
@@ -157,7 +233,7 @@
         "speaker": "Artur Avila",
         "affiliation": "IMPA",
         "abstract": "As discovered by Poincar\u00e9 in the end of the 19th century, even small perturbations of very regular dynamical systems may display chaotic features, due to complicated interactions near a homoclinic point. [\u2026]",
-        "bio": "Artur Avila (IMPA)"
+        "bio": "Artur Avila"
       },
       {
         "seminar_title": "MARCH 12th COLLOQUIUM: Ishan Levy (Copenhagen)",
@@ -167,7 +243,7 @@
         "speaker": "Ishan Levy",
         "affiliation": "Copenhagen",
         "abstract": "The homotopy groups of spheres classify continuous functions from an n-dimensional sphere to an m-dimensional sphere up to continuous deformation. They are of great interest as they control many classification problems [\u2026]",
-        "bio": "Ishan Levy (Copenhagen)"
+        "bio": "Ishan Levy"
       }
     ]
   }
