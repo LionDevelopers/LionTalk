@@ -11,7 +11,7 @@
         "speaker": "Arya Gadage",
         "affiliation": "Columbia University",
         "abstract": "This paper develops computational algorithms for testing discrete-choice random utility models (RUMs). The set of RUM-consistent choice probabilities forms a polytope, and existing computational methods rely on its vertex representation. We exploit alternative half-space (Block\u2013Marschak inequalities) and network-flow representations to develop algorithms based on the alternating direction method of multipliers and column generation. We also develop a network-flow formulation for random utility models in the consumption-budget setting. Our algorithms are better suited to GPU implementation than existing vertex-based methods. We establish convergence guarantees and provide optimality certificates for all proposed algorithms. In numerical experiments, our algorithms achieve 100\u2013600\u00d7 speedups over existing methods.",
-        "bio": "Pre Doctoral Fellow"
+        "bio": "Pre Doctoral Fellow\n                            \n                                Columbia University"
       },
       {
         "seminar_title": "To be announced.",
@@ -21,7 +21,7 @@
         "speaker": "Gina Markov",
         "affiliation": "Columbia University",
         "abstract": "To be announced.",
-        "bio": "PhD Student in Economics"
+        "bio": "PhD Student in Economics\n                            \n                                Columbia University"
       },
       {
         "seminar_title": "To be announced",
@@ -31,7 +31,7 @@
         "speaker": "Eric Verhoogen",
         "affiliation": "Columbia University",
         "abstract": "To be announced",
-        "bio": "Professor, Department of Economics and School of International and Public Affairs"
+        "bio": "Professor, Department of Economics and School of International and Public Affairs\n                            \n                                Columbia University"
       },
       {
         "seminar_title": "To be announced.",
@@ -41,7 +41,7 @@
         "speaker": "Dorothy WS Ting",
         "affiliation": "Columbia University",
         "abstract": "To be announced.",
-        "bio": "PhD Student in Economics"
+        "bio": "PhD Student in Economics\n                            \n                                Columbia University"
       },
       {
         "seminar_title": "To be announced.",
@@ -51,7 +51,7 @@
         "speaker": "Eric Heiser",
         "affiliation": "Columbia University",
         "abstract": "To be announced.",
-        "bio": "PhD Student in Economics"
+        "bio": "PhD Student in Economics\n                            \n                                Columbia University"
       },
       {
         "seminar_title": "To be announced.",
@@ -61,113 +61,7 @@
         "speaker": "Akseli Palom\u00e4ki",
         "affiliation": "Columbia University",
         "abstract": "To be announced.",
-        "bio": "PhD Student in Economics"
-      }
-    ]
-  },
-  {
-    "department": "Statistics",
-    "series": "Applied Probability Seminar Series",
-    "entries": [
-      {
-        "seminar_title": "TBA",
-        "date": "17-Dec-26",
-        "location": "303 Mudd",
-        "time": "01:10 PM - 02:10 PM",
-        "speaker": "TBA",
-        "affiliation": "N/A",
-        "abstract": "N/A",
-        "bio": "N/A"
-      },
-      {
-        "seminar_title": "TBA",
-        "date": "10-Dec-26",
-        "location": "303 Mudd",
-        "time": "01:10 PM - 02:10 PM",
-        "speaker": "TBA",
-        "affiliation": "N/A",
-        "abstract": "N/A",
-        "bio": "N/A"
-      },
-      {
-        "seminar_title": "Tracy-Widom, Gaussian, and Bootstrap: Approximations for Leading Eigenvalues in High-Dimensional PCA",
-        "date": "03-Dec-26",
-        "location": "303 Mudd",
-        "time": "01:10 PM - 02:10 PM",
-        "speaker": "Nina Therese D\u00f6rnemann",
-        "affiliation": "N/A",
-        "abstract": "Under certain conditions, the largest eigenvalue of a sample covariance matrix undergoes a well-known phase transition when the sample size n and data dimension p diverge proportionally. In the subcritical regime, this eigenvalue has fluctuations of order n^{-2/3} that can be approximated by a Tracy-Widom distribution, while in the supercritical regime, it has fluctuations of order n^{-1/2} that can be approximated with a Gaussian distribution. However, the statistical problem of determining which regime underlies a given dataset is far from resolved. We develop a new testing framework and procedure to address this problem. In particular, we demonstrate that the procedure has an asymptotically controlled level, and that it is power consistent for certain alternatives. Also, this testing procedure enables the design of a new bootstrap method for approximating the distributions of functionals of the leading sample eigenvalues within the subcritical regime, which is the first such method that is supported by theoretical guarantees.\nJoint work with Miles E. Lopes from UC Davis, preprint available at\u00a0https://arxiv.org/pdf/2503.23097",
-        "bio": "N/A"
-      },
-      {
-        "seminar_title": "Holiday",
-        "date": "26-Nov-26",
-        "location": "303 Mudd",
-        "time": "01:10 PM - 02:10 PM",
-        "speaker": "Holiday",
-        "affiliation": "N/A",
-        "abstract": "N/A",
-        "bio": "N/A"
-      },
-      {
-        "seminar_title": "TBA",
-        "date": "19-Nov-26",
-        "location": "303 Mudd",
-        "time": "01:10 PM - 02:10 PM",
-        "speaker": "TBA",
-        "affiliation": "N/A",
-        "abstract": "N/A",
-        "bio": "N/A"
-      },
-      {
-        "seminar_title": "Optimal Stopping Problems in Models with Progressively and Initially Enlarged Filtrations",
-        "date": "11-Nov-26",
-        "location": "303 Mudd",
-        "time": "01:10 PM - 02:10 PM",
-        "speaker": "Pavel Gapeev",
-        "affiliation": "N/A",
-        "abstract": "We derive closed-form solutions to optimal stopping problems related to the pricing of perpetual American standard and lookback put and call options in extensions of the Black-Merton-Scholes model under progressively and initially enlarged filtrations. It is assumed that the information available from the market is modelled by Brownian filtrations either progressively or initially enlarged with the random times at which the underlying process attains its global maximum or minimum, that is, the last hitting times for the underlying risky asset price of its running maximum or minimum over the infinite time interval, which are supposed to be progressively observed by the holders of the contracts. We show that the optimal exercise times are the first times at which the asset price process reaches certain lower or upper stochastic boundaries depending on the current values of its running maximum or minimum depending on the occurrence of the random times of the global maximum or minimum of the risky asset price process. The proof is based on the reduction of the original necessarily three-dimensional optimal stopping problems to the associated free-boundary problems and their solutions by means of the smooth-fit and either normal-reflection or normal-entrance conditions for the value functions at the optimal exercise boundaries and the edges of the state spaces of the processes, respectively. The talk is based on a joint work with Libo Li (Sydney).",
-        "bio": "N/A"
-      },
-      {
-        "seminar_title": "Freezing and satisfiability in random integer programs",
-        "date": "05-Nov-26",
-        "location": "303 Mudd",
-        "time": "01:10 PM - 02:10 PM",
-        "speaker": "Dylan Altschuler",
-        "affiliation": "N/A",
-        "abstract": "We study a model of a random centrally symmetric polytope and ask about the existence of points in the polytope with non-zero, integer coordinates. Our main results are the location of a sharp threshold for the existence of these integer points, a characterization of the typical empirical distribution of their coordinates, and showing that near the feasibility threshold these integer points are almost always totally isolated --- at linear Hamming distance to the nearest other integer point in the polytope. This is joint work with Ruben Ascoli and Will Perkins (https://arxiv.org/abs/2610.14085)",
-        "bio": "N/A"
-      },
-      {
-        "seminar_title": "Spectral Pretraining in High Dimensions: From Bayesian Computation to Semiparametric Learning",
-        "date": "29-Oct-26",
-        "location": "303 Mudd",
-        "time": "01:10 PM - 02:10 PM",
-        "speaker": "David Dunson",
-        "affiliation": "N/A",
-        "abstract": "High-dimensional factor models are widely used to learn latent structure, reduce dimension, and support prediction in modern scientific data. Their flexibility comes with a major computational challenge: MCMC algorithms can be slow, while generic mean-field variational approximations can provide a poor representation. This talk develops the idea of factor pretraining: use the high-dimensional geometry of the observed data to rapidly identify the low-dimensional structure that matters for subsequent inference. I will begin with work on parametric Bayesian factor models, where pretraining leads to striking computational gains and strong theoretical guarantees, while substantially improving on mean-field variational approximations. My focus will then shift to our recent work on semiparametric factor models with an unknown latent factor distribution. We show that remarkably a simple two stage spectral estimation-based approach has oracle performance in the high-dimensional asymptotic regime, adding new insights into the literature on statistical inverse problems and blessings of dimension. I will emphasize the statistical mechanisms behind the methods, the role of high dimensionality as a source of information rather than merely a computational burden, and applications in genomics, biodiversity, and personalized medicine.",
-        "bio": "N/A"
-      },
-      {
-        "seminar_title": "Mean-field and continuum Limits for Network Dynamics",
-        "date": "22-Oct-26",
-        "location": "303 Mudd",
-        "time": "01:10 PM - 02:10 PM",
-        "speaker": "Christian Kuehn",
-        "affiliation": "N/A",
-        "abstract": "Many complex systems arising in epidemiology, neuroscience, engineering, economics, and social dynamics are naturally described as large interacting networks. Understanding their collective behavior requires mathematical frameworks that connect finite-dimensional network models with infinite-dimensional continuum descriptions. This talk first discusses recent developments in mean-field and continuum limit theory for network dynamical systems, using kuramoto-type synchronization models as a guiding example. Starting from classical mean-field limits and their associated Vlasov equations, we discuss how networkd structure can be incorporated through graph limit objects such as graphons and how these ideas extend to a more general operator-theoretic framework based on graphops and measure-valued network descriptions. Particular emphasis is placed on measure-theoretic approaches that enable the treatment of network architectures. Then we examine dynamical consequences of these limits, including bifurcations and synchronization transitions in higher-order Kuramoto systems, where polyadic interactions can induce qualitative changes from smooth to explosive collective behavior.",
-        "bio": "N/A"
-      },
-      {
-        "seminar_title": "Diffusion approximation to Schr\u00f6dinger bridges and the convergence of entropic potentials",
-        "date": "15-Oct-26",
-        "location": "903 SSW",
-        "time": "04:10 PM - 05:25 PM",
-        "speaker": "Soumik Pal",
-        "affiliation": "N/A",
-        "abstract": "Consider the Monge-Kantorovich optimal transport problem between two Euclidean densities \u03bc and \u03bd with quadratic cost. The \u03b5-Schr\u00f6dinger bridge is the solution to the entropic regularized problem with regularization parameter \u03b5. As such, this is a solution of an optimization problem on the space of all joint densities with prescribed marginals \u03bc and \u03bd. Schr\u00f6dinger bridges are computationally tractable but rarely explicit, instead given as a solution of a pair of fixed point equations. However, they are frequently used, for small values of \u03b5, as an approximation to the optimal solution of the Monge-Kantorovich problem. To understand the errors of this approximation, it helps to ask if there are good explicit probabilistic approximations that hold as \u03b5 goes to zero. We discuss such approximations in terms of a family of diffusions, called the Mirror Langevin diffusions. This gives the following striking consequence. The \u03b5-entropic Brenier map is defined as the conditional expectation of the second coordinate given the first under the \u03b5-Schr\u00f6dinger bridge. It follows from our aproximation that, under appropriate assumptions, the difference between the \u03b5-entropic Brenier map and the Brenier map is equal to \u03b5 times one-half of the gradient of log \u03bc plus an error that is o(eps) in L2(\u03bc). This expansion holds irrespective of the second marginal \u03bd and the joint coupling.",
-        "bio": "N/A"
+        "bio": "PhD Student in Economics\n                            \n                                Columbia University"
       }
     ]
   },
