@@ -11,7 +11,7 @@
         "speaker": "Arya Gadage",
         "affiliation": "Columbia University",
         "abstract": "This paper develops computational algorithms for testing discrete-choice random utility models (RUMs). The set of RUM-consistent choice probabilities forms a polytope, and existing computational methods rely on its vertex representation. We exploit alternative half-space (Block\u2013Marschak inequalities) and network-flow representations to develop algorithms based on the alternating direction method of multipliers and column generation. We also develop a network-flow formulation for random utility models in the consumption-budget setting. Our algorithms are better suited to GPU implementation than existing vertex-based methods. We establish convergence guarantees and provide optimality certificates for all proposed algorithms. In numerical experiments, our algorithms achieve 100\u2013600\u00d7 speedups over existing methods.",
-        "bio": "Pre Doctoral Fellow"
+        "bio": "Pre Doctoral Fellow Columbia University"
       },
       {
         "seminar_title": "To be announced.",
@@ -21,7 +21,7 @@
         "speaker": "Gina Markov",
         "affiliation": "Columbia University",
         "abstract": "To be announced.",
-        "bio": "PhD Student in Economics"
+        "bio": "PhD Student in Economics Columbia University"
       },
       {
         "seminar_title": "To be announced",
@@ -31,7 +31,7 @@
         "speaker": "Eric Verhoogen",
         "affiliation": "Columbia University",
         "abstract": "To be announced",
-        "bio": "Professor, Department of Economics and School of International and Public Affairs"
+        "bio": "Professor, Department of Economics and School of International and Public Affairs Columbia University"
       },
       {
         "seminar_title": "To be announced.",
@@ -41,7 +41,7 @@
         "speaker": "Dorothy WS Ting",
         "affiliation": "Columbia University",
         "abstract": "To be announced.",
-        "bio": "PhD Student in Economics"
+        "bio": "PhD Student in Economics Columbia University"
       },
       {
         "seminar_title": "To be announced.",
@@ -51,7 +51,7 @@
         "speaker": "Eric Heiser",
         "affiliation": "Columbia University",
         "abstract": "To be announced.",
-        "bio": "PhD Student in Economics"
+        "bio": "PhD Student in Economics Columbia University"
       },
       {
         "seminar_title": "To be announced.",
@@ -61,7 +61,7 @@
         "speaker": "Akseli Palom\u00e4ki",
         "affiliation": "Columbia University",
         "abstract": "To be announced.",
-        "bio": "PhD Student in Economics"
+        "bio": "PhD Student in Economics Columbia University"
       }
     ]
   },
